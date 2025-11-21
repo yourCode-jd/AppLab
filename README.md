@@ -8,7 +8,7 @@ AppLab is a fully responsive and modern landing page built using HTML, CSS, Java
 
 ## 🚀 Github Demo
 
-[View Here](https://yourcode-jd.github.io/Finanza/)
+[View Here](https://yourcode-jd.github.io/AppLab/)
 
 ---
 
